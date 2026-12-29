@@ -5,7 +5,7 @@ function updateThemeButton() {
   const label = isLight ? 'Switch to dark theme' : 'Switch to light theme';
   themeToggle.setAttribute('aria-label', label);
   themeToggle.title = label;
-  document.querySelector('meta[name="theme-color"]').content = isLight ? '#f7f3fa' : '#151318';
+  document.querySelector('meta[name="theme-color"]').content = isLight ? '#ffffff' : '#151318';
 }
 themeToggle.addEventListener('click', () => {
   const theme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';

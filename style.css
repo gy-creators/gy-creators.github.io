@@ -134,8 +134,8 @@ footer a { color: var(--purple); }
 /* Theme switch */
 :root[data-theme="light"] {
   color-scheme: light;
-  --bg: #f7f3fa;
-  --surface: #eee7f3;
+  --bg: #ffffff;
+  --surface: #f7f3fa;
   --ink: #211928;
   --muted: #62566a;
   --purple: #7040a0;
