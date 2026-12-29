@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100b19">
+<script>
+  try {
+    document.documentElement.dataset.theme = localStorage.getItem('gy-theme') === 'light' ? 'light' : 'dark';
+  } catch {
+    document.documentElement.dataset.theme = 'dark';
+  }
+</script>
+<title>GY Creators — Creator Design Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="GY Creators home"><span class="mark">GY</span><span>GY <b>Creators</b><small>CREATOR STUDIO</small></span></a>
+    <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#clients">Clients</a>
+      <a href="#services">Services</a>
+      <a href="#what-we-do">What we do</a>
+      <a href="#templates">Templates</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Get in touch <span>↗</span></a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+      <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>
+      <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg>
+    </button>
+  </div>
+</header>
+<main>
+<section id="home" class="hero">
+ <div class="wrap hero-grid">
+  <div class="hero-copy">
+   <div class="eyebrow"><i></i> DESIGN FOR CREATORS</div>
+   <h1>Your stream.<br><em>Your look.</em></h1>
+   <p>Logos, thumbnails and stream overlays for creators. Need help getting started? We can help with that too.</p>
+   <div class="actions"><a class="button primary" href="#services">View services <span>↗</span></a><a class="button secondary" href="#contact">Start a project</a></div>
+  </div>
+  <figure class="art">
+   <div class="poster" role="img" aria-label="GY Creators purple typographic design study">
+    <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+     <defs>
+      <pattern id="lines" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V7" stroke="#241432" stroke-width="1.5"/></pattern>
+      <clipPath id="letter"><text x="39" y="260" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-style="italic" font-size="242" letter-spacing="-29">GY</text></clipPath>
+     </defs>
+     <path d="M22 23H478M22 377H478" stroke="#261735" stroke-width="1.5"/>
+     <text x="22" y="47" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">GY / CREATOR STUDIO</text>
+     <text x="478" y="47" text-anchor="end" font-family="Arial,sans-serif" font-size="11" font-weight="700">FIG. 01</text>
+     <g transform="rotate(-8 250 195)">
+      <text x="46" y="272" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-style="italic" font-size="242" letter-spacing="-29" fill="#422163">GY</text>
+      <text x="39" y="260" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-style="italic" font-size="242" letter-spacing="-29" fill="#171020">GY</text>
+      <path d="M28 235L430 180V211L28 267Z" fill="#c895ff" clip-path="url(#letter)"/>
+      <path d="M28 235L430 180V211L28 267Z" fill="url(#lines)" clip-path="url(#letter)"/>
+      <path d="M32 286H144M32 292H91" stroke="#231431" stroke-width="2"/>
+     </g>
+     <path d="M447 80v27m-13-13h26" stroke="#241432" stroke-width="2"/>
+     <text x="22" y="363" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">VISUAL IDENTITY</text>
+     <text x="478" y="363" text-anchor="end" font-family="Arial,sans-serif" font-size="11" font-weight="700">GY CREATORS</text>
+    </svg>
+   </div>
+   <figcaption><span>Studio design study</span><span>01 / 01</span></figcaption>
+  </figure>
+ </div>
+</section>
+<section id="clients" class="section clients">
+ <div class="wrap">
+  <div class="eyebrow"><i></i> CLIENTS</div>
+  <div class="section-head"><h2>Who we work with</h2><p>Design support for different kinds of creator channels.</p></div>
+  <div class="audiences">
+   <article><span>01 /</span><h3>Streamers</h3><p>Channel graphics and overlays for live broadcasts.</p></article>
+   <article><span>02 /</span><h3>Video creators</h3><p>Thumbnails and logos for a consistent video identity.</p></article>
+   <article><span>03 /</span><h3>New creators</h3><p>Visual direction and guidance for getting started.</p></article>
+  </div>
+ </div>
+</section>
+<section id="services" class="services section">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow"><i></i> SERVICES</div><h2>Creator services</h2></div><p>Choose a service to tell us about your project.</p></div>
+  <div class="cards">
+   <article class="card"><div class="icon"><svg viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="29" rx="4"/><circle cx="16" cy="18" r="3"/><path d="m8 33 11-10 7 6 7-9 9 12"/></svg></div><span class="num">01</span><h3>Thumbnails</h3><p>Eye-catching thumbnails designed to make your videos and streams more clickable.</p><a class="service-link" data-service="Thumbnails" href="#contact">Enquire <span>↗</span></a></article>
+   <article class="card"><div class="icon"><svg viewBox="0 0 48 48"><path d="m24 5 17 8v12c0 9-9 15-17 19C16 40 7 34 7 25V13z"/><path d="m16 29 5-14 5 14m-8-5h7m3-9 5 8 5-8m-5 8v7"/></svg></div><span class="num">02</span><h3>Logos</h3><p>Distinctive logos that make your creator brand recognizable across platforms.</p><a class="service-link" data-service="Logos" href="#contact">Enquire <span>↗</span></a></article>
+   <article class="card"><div class="icon"><svg viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="29" rx="3"/><path d="M5 15h38M12 21h13v10H12zm19 0h7m-7 6h7M17 42h14m-7-5v5"/></svg></div><span class="num">03</span><h3>Stream overlays</h3><p>Coordinated broadcast layouts and frames for a polished live stream.</p><a class="service-link" data-service="Stream overlays" href="#contact">Enquire <span>↗</span></a></article>
+   <article class="card"><div class="icon"><svg viewBox="0 0 48 48"><path d="M5 11c8-3 14-2 19 3 5-5 11-6 19-3v25c-8-3-14-2-19 3-5-5-11-6-19-3zM24 14v25M10 18c4-1 7 0 10 2m-10 5c4-1 7 0 10 2m9-7c3-2 6-3 10-2m-10 9c3-2 6-3 10-2"/></svg></div><span class="num">04</span><h3>Streaming guidance</h3><p>Practical guidance to help you get started and improve your streaming setup.</p><a class="service-link" data-service="Streaming guidance" href="#contact">Enquire <span>↗</span></a></article>
+  </div>
+ </div>
+</section>
+<section id="what-we-do" class="section process">
+ <div class="wrap">
+  <div class="eyebrow"><i></i> WHAT WE DO</div>
+  <h2>How a project starts</h2>
+  <div class="audiences steps">
+   <article><span>01 /</span><h3>Share your idea</h3><p>Tell us about your channel, the graphics you need and any references you like.</p></article>
+   <article><span>02 /</span><h3>Set the direction</h3><p>Discuss the style, colors and formats for your project.</p></article>
+   <article><span>03 /</span><h3>Discuss the details</h3><p>Agree on the scope and next steps before work begins.</p></article>
+  </div>
+ </div>
+</section>
+<section id="templates" class="section templates">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow"><i></i> TEMPLATES</div><h2>Design starting points</h2></div><p>Sample layouts to explore. Ask about adapting one to your channel.</p></div>
+  <div class="template-grid">
+   <article class="template">
+    <div class="sample sample-thumb" aria-hidden="true"><span>VIDEO / 01</span><strong>PLAY<br>MODE</strong><b>↗</b></div>
+    <h3>Bold thumbnail</h3><a class="service-link" data-service="Thumbnails" href="#contact">Enquire about this style ↗</a>
+   </article>
+   <article class="template">
+    <div class="sample sample-overlay" aria-hidden="true"><span>LIVE / 02</span><div class="sample-frame"></div><b>CHAT</b></div>
+    <h3>Stream layout</h3><a class="service-link" data-service="Stream overlays" href="#contact">Enquire about this style ↗</a>
+   </article>
+   <article class="template">
+    <div class="sample sample-logo" aria-hidden="true"><span>MARK / 03</span><strong>G</strong></div>
+    <h3>Creator mark</h3><a class="service-link" data-service="Logos" href="#contact">Enquire about this style ↗</a>
+   </article>
+  </div>
+ </div>
+</section>
+<section id="about" class="about section"><div class="wrap about-inner"><div><div class="eyebrow"><i></i> ABOUT THE STUDIO</div><h2>About the studio.</h2></div><p>GY Creators is a design studio for streamers and content creators. We work on channel graphics and offer streaming guidance. If you have something else in mind, send us the details.</p></div></section>
+<section id="contact" class="contact section"><div class="wrap contact-box"><div><div class="eyebrow"><i></i> GET IN TOUCH</div><h2>Tell us about your project.</h2><p>Share your idea and the service you’re looking for.</p><a class="email" href="mailto:gyserivces.owner@gmail.com">gyserivces.owner@gmail.com</a></div>
+<form id="contact-form"><label for="name">Your name</label><input id="name" required placeholder="Creator name"><label for="service">Service</label><select id="service"><option>General enquiry</option><option>Thumbnails</option><option>Logos</option><option>Stream overlays</option><option>Streaming guidance</option><option>Other</option></select><label for="details">Project details</label><textarea id="details" required rows="3" placeholder="Describe your project"></textarea><button class="button primary" type="submit">Open email draft <span>↗</span></button><small>This opens your email app with your project details.</small></form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> GY Creators</span><a href="#home">Back to top ↑</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
