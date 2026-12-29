@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#ffffff">
 <script>
   try {
-    document.documentElement.dataset.theme = localStorage.getItem('gy-theme') === 'dark' ? 'dark' : 'light';
+    document.documentElement.dataset.theme = localStorage.getItem('gy-theme-v2') === 'dark' ? 'dark' : 'light';
   } catch {
     document.documentElement.dataset.theme = 'light';
   }
@@ -182,6 +182,6 @@
 </div></section>
 </main>
 <footer><div class="wrap"><span>© <span id="year"></span> GY Creators</span><a href="#home">Back to top ↑</a></div></footer>
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@ function updateThemeButton() {
 themeToggle.addEventListener('click', () => {
   const theme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
   document.documentElement.dataset.theme = theme;
-  try { localStorage.setItem('gy-theme', theme); } catch {}
+  try { localStorage.setItem('gy-theme-v2', theme); } catch {}
   updateThemeButton();
 });
 updateThemeButton();
