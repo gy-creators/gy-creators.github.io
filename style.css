@@ -236,3 +236,45 @@ footer a { color: var(--purple); }
  .work-grid, .package-grid, .compare-grid, .review-inner, .faq-grid { grid-template-columns: 1fr; }
  .work-grid, .package-grid { gap: 14px; }
 }
+
+/* Display typography inspired by angular esports lettering */
+@font-face {
+  font-family: "Oxanium";
+  src: url("fonts/oxanium-variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root { --display-font: "Oxanium", "Segoe UI", sans-serif; }
+.brand, .mark, .nav nav, .eyebrow, .hero h1, .section h2,
+.card h3, .audiences h3, .template h3, .work-card b, .package-grid h3,
+.dialog-head h2, .button {
+  font-family: var(--display-font);
+}
+.brand { font-weight: 800; letter-spacing: -.045em; }
+.brand b, .mark { font-weight: 800; }
+.nav nav { font-weight: 650; letter-spacing: -.025em; }
+.eyebrow { font-weight: 700; letter-spacing: .14em; }
+.hero h1 {
+  font-size: clamp(40px, 5.15vw, 78px);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.hero h1 em {
+  font-family: var(--display-font);
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+.section h2 {
+  font-size: clamp(30px, 3.7vw, 54px);
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+.card h3, .audiences h3, .template h3, .package-grid h3 { font-weight: 700; letter-spacing: -.035em; }
+.button { font-weight: 700; }
+@media (max-width: 620px) {
+  .hero h1 { font-size: clamp(38px, 9.5vw, 64px); }
+}
