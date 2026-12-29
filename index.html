@@ -23,6 +23,8 @@
       <a href="#home">Home</a>
       <a href="#clients">Clients</a>
       <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#pricing">Pricing</a>
       <a href="#what-we-do">What we do</a>
       <a href="#templates">Templates</a>
       <a href="#about">About</a>
@@ -121,9 +123,62 @@
   </div>
  </div>
 </section>
+<section id="portfolio" class="section showcase">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow"><i></i> SELECTED STUDIES</div><h2>Portfolio</h2></div><p>Explore original design studies for thumbnails, overlays and creator identities.</p></div>
+  <div class="work-grid">
+   <button class="work-card" type="button" data-preview="portfolio-thumbnail.svg" data-title="Neon Rush" data-kind="Thumbnails"><img src="portfolio-thumbnail.svg" alt="Purple mountain landscape thumbnail with bold Neon Rush lettering"><span><b>Neon Rush</b><small>Thumbnail study ↗</small></span></button>
+   <button class="work-card" type="button" data-preview="portfolio-overlay.svg" data-title="Live scene" data-kind="Stream overlays"><img src="portfolio-overlay.svg" alt="Purple broadcast frame and chat panel layout"><span><b>Live scene</b><small>Overlay study ↗</small></span></button>
+   <button class="work-card" type="button" data-preview="portfolio-mark.svg" data-title="GY identity" data-kind="Logos"><img src="portfolio-mark.svg" alt="Angular purple GY emblem design"><span><b>GY identity</b><small>Logo study ↗</small></span></button>
+  </div>
+ </div>
+</section>
+<section class="section comparison">
+ <div class="wrap compare-grid">
+  <div><div class="eyebrow"><i></i> DESIGN BREAKDOWN</div><h2>See the difference</h2><p>Drag the slider to compare a simple scene with the finished thumbnail study.</p></div>
+  <div class="compare-wrap">
+   <div class="compare" id="compare">
+    <img src="portfolio-thumbnail.svg" alt="Finished Neon Rush thumbnail">
+    <div class="compare-before"><img src="thumbnail-before.svg" alt="Original muted landscape scene"></div>
+    <div class="compare-divider" aria-hidden="true"><span>↔</span></div>
+    <span class="compare-label left">Before</span><span class="compare-label right">After</span>
+   </div>
+   <label class="sr-only" for="compare-range">Compare before and after</label>
+   <input id="compare-range" type="range" min="0" max="100" value="50">
+  </div>
+ </div>
+</section>
+<section id="pricing" class="section pricing">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow"><i></i> PRICING</div><h2>Choose your scope</h2></div><p>Every project is quoted based on the work involved.</p></div>
+  <div class="package-grid">
+   <article><span class="package-index">01 /</span><h3>Single design</h3><p>For one thumbnail, logo or overlay element.</p><strong>Custom quote</strong><a class="service-link" href="#contact" data-package="Single design">Request a quote ↗</a></article>
+   <article><span class="package-index">02 /</span><h3>Channel kit</h3><p>For a coordinated set of channel graphics.</p><strong>Custom quote</strong><a class="service-link" href="#contact" data-package="Channel kit">Request a quote ↗</a></article>
+   <article><span class="package-index">03 /</span><h3>Studio setup</h3><p>For a broader visual identity and streaming guidance.</p><strong>Custom quote</strong><a class="service-link" href="#contact" data-package="Studio setup">Request a quote ↗</a></article>
+  </div>
+ </div>
+</section>
+<section class="section reviews" id="reviews">
+ <div class="wrap review-inner"><div><div class="eyebrow"><i></i> CLIENT REVIEWS</div><h2>Client feedback</h2></div><p>Client reviews will appear here as projects are completed. Have feedback to share? <a class="service-link" href="mailto:gyserivces.owner@gmail.com?subject=GY%20Creators%20feedback">Email the studio ↗</a></p></div>
+</section>
+<section class="section faq" id="faq">
+ <div class="wrap faq-grid"><div><div class="eyebrow"><i></i> FAQ</div><h2>Common questions</h2></div>
+ <div class="faq-list">
+  <details><summary>How long does a project take?</summary><p>Timing depends on the scope and current workload. Include your deadline when you enquire so we can discuss it.</p></details>
+  <details><summary>Can I request revisions?</summary><p>Tell us what you need changed. Revision scope can be agreed before the project starts.</p></details>
+  <details><summary>How is pricing decided?</summary><p>Quotes depend on the number of designs, formats and complexity. Send your requirements for an estimate.</p></details>
+  <details><summary>How do I pay?</summary><p>Payment options and terms can be discussed when you receive your quote.</p></details>
+  <details><summary>Can you help with streaming setup?</summary><p>Yes, choose Streaming guidance in the enquiry form and describe your setup.</p></details>
+ </div></div>
+</section>
+<dialog id="preview-dialog" class="preview-dialog">
+ <div class="dialog-head"><h2 id="preview-title">Design preview</h2><button type="button" class="close-preview" aria-label="Close preview">×</button></div>
+ <div id="preview-content"></div>
+ <a class="button primary" id="preview-enquire" href="#contact">Enquire about this design ↗</a>
+</dialog>
 <section id="about" class="about section"><div class="wrap about-inner"><div><div class="eyebrow"><i></i> ABOUT THE STUDIO</div><h2>About the studio.</h2></div><p>GY Creators is a design studio for streamers and content creators. We work on channel graphics and offer streaming guidance. If you have something else in mind, send us the details.</p></div></section>
-<section id="contact" class="contact section"><div class="wrap contact-box"><div><div class="eyebrow"><i></i> GET IN TOUCH</div><h2>Tell us about your project.</h2><p>Share your idea and the service you’re looking for.</p><a class="email" href="mailto:gyserivces.owner@gmail.com">gyserivces.owner@gmail.com</a></div>
-<form id="contact-form"><label for="name">Your name</label><input id="name" required placeholder="Creator name"><label for="service">Service</label><select id="service"><option>General enquiry</option><option>Thumbnails</option><option>Logos</option><option>Stream overlays</option><option>Streaming guidance</option><option>Other</option></select><label for="details">Project details</label><textarea id="details" required rows="3" placeholder="Describe your project"></textarea><button class="button primary" type="submit">Open email draft <span>↗</span></button><small>This opens your email app with your project details.</small></form>
+<section id="contact" class="contact section"><div class="wrap contact-box"><div><div class="eyebrow"><i></i> GET IN TOUCH</div><h2>Tell us about your project.</h2><p>Share your idea and the service you’re looking for.</p><a class="email" href="mailto:gyserivces.owner@gmail.com">gyserivces.owner@gmail.com</a><p><a class="service-link" href="mailto:gyserivces.owner@gmail.com?subject=Discord%20contact%20request">Request Discord contact ↗</a></p></div>
+<form id="contact-form"><label for="name">Your name</label><input id="name" required placeholder="Creator name"><label for="service">Service</label><select id="service"><option>General enquiry</option><option>Thumbnails</option><option>Logos</option><option>Stream overlays</option><option>Streaming guidance</option><option>Other</option></select><label for="budget">Budget (optional)</label><input id="budget" placeholder="Your estimated budget"> <label for="deadline">Deadline (optional)</label><input id="deadline" placeholder="When do you need it?"> <label for="details">Project details</label><textarea id="details" required rows="3" placeholder="Describe your project"></textarea><button class="button primary" type="submit">Open email draft <span>↗</span></button><small>This opens your email app with your project details.</small></form>
 </div></section>
 </main>
 <footer><div class="wrap"><span>© <span id="year"></span> GY Creators</span><a href="#home">Back to top ↑</a></div></footer>
