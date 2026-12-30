@@ -308,3 +308,6 @@ a, button { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000
 .work-card b, .package-grid h3, .dialog-head h2, .button {
   font-family: "Inter", "Segoe UI", Arial, sans-serif;
 }
+@font-face { font-family: "GYLogo"; src: url("fonts/oxanium-variable.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: swap; }
+body, body * { font-family: "Segoe UI", Arial, sans-serif !important; }
+.brand, .brand span, .brand b, .brand small, .brand .mark { font-family: "GYLogo", "Segoe UI", Arial, sans-serif !important; }
